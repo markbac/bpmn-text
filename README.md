@@ -95,6 +95,8 @@ or clone it yourself: `git clone https://github.com/markbac/bpmn-text
 `~\bpmn-text\scripts\update.ps1 -Serve`). [Deployment](docs/deployment.md)
 covers servers, Docker and proxies.
 
+**With the other dev tools:** [devtools-installer](https://github.com/markbac/devtools-installer) installs and updates bpmn-text on a Windows dev PC, in WSL or in a Windows folder, together with groma, codelens, techwright and the rest.
+
 ## Web editor
 
 ![The web editor](docs/images/editor.png)
